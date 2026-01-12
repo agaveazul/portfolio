@@ -79,7 +79,7 @@ export default function About() {
                 I&apos;ve shipped 30+ digital products, led teams through
                 hypergrowth, and built platforms for millions of users. I&apos;m
                 especially passionate about the impact of generative AI on
-                consumer experiences — from intelligent matching algorithms to
+                consumer experiences, from intelligent matching algorithms to
                 dynamic UX personalization.
               </p>
             )}

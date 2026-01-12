@@ -32,12 +32,13 @@ const experienceData: TimelineItem[] = [
     role: "Senior Product Manager",
     location: "Toronto, ON",
     description:
-      "Leading product strategy and development across AIR MILES Receipts and Rewards platforms. Driving LLM, OCR, and ML integration to power intelligent automation and personalized redemption experiences.",
+      "The second-largest Canadian coalition loyalty program with partnerships with leading global brands.",
     achievements: [
-      "Implemented LLM-powered offer matching, improving match rates by 20%",
-      "Rebuilt the mobile app in Flutter to improve velocity and cross-platform efficiency",
-      "Delivered rebrand and UX redesign in collaboration with marketing and design",
-      "Deployed machine learning for reward recommendations to improve engagement",
+      "Led development of an LLM-assisted matching algorithm, improving offer match rates by 20%.",
+      "Launched a redesigned, award-winning points-earning experience through AIR MILES Receipts.",
+      "Defined and owned personalization strategy for reward recommendations, improving relevance and engagement.",
+      "Led GenAI upskilling initiatives across product and design teams, establishing shared patterns for LLM usage.",
+      "Recipient of BMO’s “Best of the Best” award, recognizing top-performing product leaders across the organization.",
     ],
     skills: ["Product Strategy", "Machine Learning", "Personalization"],
     technologies: ["LLMs", "OCR Technology", "Flutter", "ML"],
@@ -49,12 +50,11 @@ const experienceData: TimelineItem[] = [
     role: "Group Product Manager",
     location: "Remote (US-based)",
     description:
-      "Reported to the CPO and led a team of 4 PMs across ordering, menu management, loyalty, and platform integrations for enterprise restaurant brands.",
+      "A US-based enterprise eCommerce platform for large scale restaurant brands.",
     achievements: [
-      "Launched enterprise loyalty platform that contributed to securing national QSR accounts",
-      "Built custom ordering API that unlocked a new revenue stream via white-labeled apps",
-      "Shipped performance improvements including gradual loading, reducing drop-off by 10%",
-      "Delivered loyalty adapter to streamline integration with third-party providers",
+      "Reported to the CPO and led a team of 4 PMs owning ordering, menu, customization, and loyalty domains.",
+      "Defined product vision, goals, and roadmap in close partnership with business and technology leadership.",
+      "Launched reordering flows (+5% conversion), gradual menu loading (–10% drop-offs), and zero-to-one ordering APIs and a loyalty platform to unlock new global revenue streams.",
     ],
     skills: [
       "Enterprise SaaS",
@@ -76,12 +76,9 @@ const experienceData: TimelineItem[] = [
     role: "Founder",
     location: "Toronto, ON",
     description:
-      "Conceived and launched a mobile restaurant discovery platform based on social recommendations. Led product design, development, and go-to-market strategy.",
+      "A mobile restaurant discovery and sharing platform based on friend-to-friend recommendations.",
     achievements: [
-      "Designed, built, and launched full-stack platform in under 6 months (solo)",
-      "Developed social recommendation algorithm and user-generated content model",
-      "Shipped React Native apps for iOS & Android, powered by MERN stack",
-      "Conducted user research, built roadmap, and led growth experiments",
+      "Founded and launched a friend-to-friend restaurant discovery app on iOS and Android within 6 months, gaininghands-on experience in zero-to-one product development and full-stack execution.",
     ],
     skills: [
       "Founding/0→1",
@@ -98,12 +95,11 @@ const experienceData: TimelineItem[] = [
     role: "Senior Product Manager & Head of Experimentation",
     location: "Toronto, ON",
     description:
-      "Led product strategy across Loblaw&apos;s digital portfolio, including Canada&apos;s largest grocery and apparel businesses. Created a centralized experimentation program used by 26+ teams.",
+      "Loblaw is the largest Canadian retailer with eCommerce and digital properties in grocery, apparel, loyalty, and more.",
     achievements: [
-      "Owned eCommerce roadmap for JoeFresh.com, Canada&apos;s top apparel site",
-      "Built and scaled experimentation CoE supporting 26+ digital properties",
-      "Led cross-functional team of 7 → drove experiment-based product delivery",
-      "Managed complete redesign and relaunch of digital storefronts",
+      "Led an internal consultancy team of 7 focused on experiment-led product development.",
+      "Owned the eCommerce product roadmap for joefresh.com, Canada’s largest online apparel business.",
+      "Led cross-functional teams of developers, designers, and business stakeholders through a full site refresh.",
     ],
     skills: [
       "Digital Retail",
