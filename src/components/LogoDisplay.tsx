@@ -7,12 +7,14 @@ export default function LogoDisplay() {
   const { isInExperienceSection, assets, activeExperienceId } =
     useActiveExperience();
 
-  if (!isInExperienceSection || !assets) {
+  if (!isInExperienceSection || !assets || !assets.logoPath) {
     return null;
   }
 
   // Use brand color background for companies with white logos (como)
   const needsColoredBackground = activeExperienceId === 3; // como has white logo
+  // Logo is a square app icon with its own background — no white wrapper needed
+  const hasOwnBackground = activeExperienceId === 5; // Brain Rot app icon
 
   return (
     <AnimatePresence mode="wait">
@@ -31,13 +33,17 @@ export default function LogoDisplay() {
         }}
       >
         <div
-          className={`backdrop-blur-sm rounded-xl p-4 shadow-2xl border ${
-            needsColoredBackground
-              ? "border-white/40"
-              : "bg-white/95 border-white/40"
+          className={`backdrop-blur-sm rounded-xl shadow-2xl border ${
+            hasOwnBackground
+              ? "border-white/20 overflow-hidden p-0"
+              : needsColoredBackground
+              ? "border-white/40 p-4"
+              : "bg-white/95 border-white/40 p-4"
           }`}
           style={
-            needsColoredBackground
+            hasOwnBackground
+              ? { boxShadow: `0 15px 50px ${assets.brandColor}50, 0 5px 15px ${assets.brandColor}30` }
+              : needsColoredBackground
               ? {
                   backgroundColor: `${assets.brandColor}`,
                   boxShadow: `0 15px 50px ${assets.brandColor}50, 0 5px 15px ${assets.brandColor}30`,
@@ -52,7 +58,7 @@ export default function LogoDisplay() {
             alt="Company Logo"
             width={120}
             height={40}
-            className="w-auto h-10"
+            className={hasOwnBackground ? "w-auto h-16 block" : "w-auto h-10"}
             priority
           />
         </div>

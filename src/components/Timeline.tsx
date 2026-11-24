@@ -22,12 +22,59 @@ interface TimelineItem {
   achievements: string[];
   skills: string[];
   technologies: string[];
+  links?: { label: string; url: string }[];
 }
 
 const experienceData: TimelineItem[] = [
   {
+    id: 6,
+    period: "Mar 2026–Present",
+    company: "DealMaker",
+    role: "Principal Product Manager, AI & Issuer Experience",
+    location: "Toronto, ON",
+    description:
+      "White-label capital formation platform powering equity crowdfunding and private raises.",
+    achievements: [
+      "Shipped an AI chat assistant for issuers, cutting routine questions to internal teams by 25%.",
+      "Launched the DealMaker MCP, supporting issuers through onboarding and live raise activities.",
+      "Led AI-driven regulatory due diligence, making the process 30% faster.",
+      "Launched AI-assisted legal filing drafts, cutting turnaround from weeks to days.",
+      "Reimagined issuer onboarding end to end, making it 20% faster.",
+      "Defined the information architecture and a personalized next-best-action home page that guides issuers to their next step.",
+      "Regularly present product roadmaps and AI strategy to executive leadership.",
+    ],
+    skills: [
+      "AI Product Strategy",
+      "Personalization",
+      "Regulated Fintech",
+      "Executive Communication",
+    ],
+    technologies: ["LLMs", "MCP", "AI Chat Assistants", "Intelligent Automation"],
+  },
+  {
+    id: 5,
+    period: "2025–Present",
+    company: "Brain Rot",
+    role: "Founder & Developer",
+    location: "Toronto, ON",
+    description:
+      "A daily logic puzzle app where you place one queen per color region without conflicts. Built in Flutter using AI-assisted development with Claude Code and Codex.",
+    achievements: [
+      "Designed and shipped a fully playable puzzle game on iOS and Android as a solo developer.",
+      "Implemented daily puzzles, practice mode, leaderboards, and battle modes.",
+      "Used Claude Code and Codex throughout development to accelerate shipping.",
+      "Currently in beta — try it on iOS or Android.",
+    ],
+    skills: ["0→1 Development", "Game Design", "AI-assisted Development", "Mobile"],
+    technologies: ["Flutter", "Dart", "Claude Code", "Codex", "iOS", "Android"],
+    links: [
+      { label: "Try on iOS", url: "https://testflight.apple.com/join/VSfwakWc" },
+      { label: "Try on Android", url: "https://appdistribution.firebase.dev/i/e6b5d18d1e7d974a" },
+    ],
+  },
+  {
     id: 1,
-    period: "2024–Present",
+    period: "2024–2026",
     company: "AIR MILES",
     role: "Senior Product Manager",
     location: "Toronto, ON",
@@ -78,7 +125,7 @@ const experienceData: TimelineItem[] = [
     description:
       "A mobile restaurant discovery and sharing platform based on friend-to-friend recommendations.",
     achievements: [
-      "Founded and launched a friend-to-friend restaurant discovery app on iOS and Android within 6 months, gaininghands-on experience in zero-to-one product development and full-stack execution.",
+      "Founded and launched a friend-to-friend restaurant discovery app on iOS and Android within 6 months, gaining hands-on experience in zero-to-one product development and full-stack execution.",
     ],
     skills: [
       "Founding/0→1",
@@ -239,6 +286,27 @@ function TimelineItemComponent({ item }: { item: TimelineItem }) {
             </div>
           </div>
         </div>
+
+        {/* Links */}
+        {item.links && item.links.length > 0 && (
+          <div className="mt-4 flex flex-wrap gap-3">
+            {item.links.map((link, i) => (
+              <a
+                key={i}
+                href={link.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium px-4 py-2 rounded-md border transition-colors duration-200"
+                style={{
+                  borderColor: getExperienceBrandColor(item.id),
+                  color: getExperienceBrandColor(item.id),
+                }}
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+        )}
       </div>
     </motion.div>
   );
@@ -264,9 +332,9 @@ export default function Timeline() {
             Professional Experience
           </h2>
           <p className="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
-            My journey in product leadership, building and scaling SaaS
-            platforms from conception through high growth across B2C and B2B2C
-            markets.
+            My journey in product leadership, from scaling eCommerce and loyalty
+            platforms to building AI-enabled, personalized experiences for
+            regulated fintech and consumer markets.
           </p>
         </motion.div>
 
@@ -296,6 +364,8 @@ export default function Timeline() {
 // Helper function to get brand color by experience ID
 function getExperienceBrandColor(experienceId: number): string {
   const colorMap: Record<number, string> = {
+    6: "#2E9990", // DealMaker
+    5: "#7EC8A4", // Brain Rot
     1: "#1f68da", // AIR MILES
     2: "#2f3452", // PAR Ordering - Group Product Manager
     3: "#E7544F", // como

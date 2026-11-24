@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 
 export interface ExperienceAssets {
   brandColor: string;
-  logoPath: string;
+  logoPath?: string;
   mobileScreenshot: string;
   mobileScreenshot2?: string;
   webScreenshot?: string;
@@ -95,6 +95,19 @@ export function useActiveExperience() {
 // Asset mapping for each experience
 function getExperienceAssets(experienceId: number): ExperienceAssets | null {
   const assetMap: Record<number, ExperienceAssets> = {
+    6: {
+      // DealMaker
+      brandColor: "#2E9990",
+      mobileScreenshot: "/companies/dealmaker/mobile-screenshot.png",
+      webScreenshot: "/companies/dealmaker/web-screenshot.png",
+    },
+    5: {
+      // Brain Rot
+      brandColor: "#7EC8A4",
+      logoPath: "/companies/brainrot/logo.png",
+      mobileScreenshot: "/companies/brainrot/mobile-screenshot.png",
+      mobileScreenshot2: "/companies/brainrot/mobile-screenshot2.png",
+    },
     1: {
       // AIR MILES
       brandColor: "#1f68da",

@@ -20,11 +20,25 @@ interface Project {
   technologies: string[];
   demoUrl?: string;
   githubUrl?: string;
+  iosUrl?: string;
+  androidUrl?: string;
   imageUrl?: string;
   featured: boolean;
 }
 
 const projectsData: Project[] = [
+  {
+    id: 4,
+    title: "Brain Rot (Beta)",
+    description: "Daily logic puzzle app for iOS and Android. Place queens without conflict.",
+    longDescription:
+      "A daily logic puzzle app where you place one queen per color region on the board without any queens touching. Built in Flutter as a solo developer using Claude Code and Codex. Features daily puzzles, practice mode, leaderboards, and battle modes. Currently in beta.",
+    technologies: ["Flutter", "Dart", "Claude Code", "Codex", "iOS", "Android"],
+    iosUrl: "https://testflight.apple.com/join/VSfwakWc",
+    androidUrl: "https://appdistribution.firebase.dev/i/e6b5d18d1e7d974a",
+    imageUrl: "/project-brainrot.png",
+    featured: true,
+  },
   {
     id: 1,
     title: "AIR MILES Receipts",
@@ -139,6 +153,32 @@ function ProjectCard({ project }: { project: Project }) {
 
         {/* Action Buttons */}
         <div className="flex space-x-3">
+          {project.iosUrl && (
+            <motion.a
+              href={project.iosUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 bg-[var(--accent)] text-white text-center py-2 px-4 rounded-md text-sm font-medium"
+              variants={projectButton}
+              whileHover="whileHover"
+              whileTap="whileTap"
+            >
+              Try on iOS
+            </motion.a>
+          )}
+          {project.androidUrl && (
+            <motion.a
+              href={project.androidUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex-1 border border-[var(--border)] text-[var(--text-primary)] text-center py-2 px-4 rounded-md text-sm font-medium hover:bg-[var(--background-secondary)] transition-colors duration-200"
+              variants={projectButton}
+              whileHover="whileHover"
+              whileTap="whileTap"
+            >
+              Try on Android
+            </motion.a>
+          )}
           {project.demoUrl && (
             <motion.a
               href={project.demoUrl}

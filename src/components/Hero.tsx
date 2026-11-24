@@ -74,7 +74,7 @@ export default function Hero() {
                 animate={heroInView ? "animate" : "initial"}
                 transition={{ delay: 0.3 }}
               >
-                Driving next-gen experiences in B2C & B2B2C markets
+                Driving AI-enabled experiences across fintech, loyalty & eCommerce
               </motion.h3>
             </div>
 
@@ -85,11 +85,11 @@ export default function Hero() {
               animate={heroInView ? "animate" : "initial"}
               transition={{ delay: 0.4 }}
             >
-              I&apos;m Richard Strauss, a senior product leader with 9+ years of
-              experience building and scaling digital products across eCommerce,
-              loyalty, and SaaS. I specialize in generative AI, platforms, and
-              experimentation, currently leading AI-driven product initiatives
-              at AIR MILES.
+              I&apos;m Richard Strauss, a principal product leader with 9+ years
+              of experience building and scaling digital products across
+              fintech, eCommerce, loyalty, and SaaS. I specialize in generative
+              AI, personalization, and experimentation, currently leading
+              AI-driven issuer experience at DealMaker.
             </motion.p>
 
             <motion.div
