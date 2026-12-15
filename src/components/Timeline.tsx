@@ -36,7 +36,7 @@ const experienceData: TimelineItem[] = [
       "White-label capital formation platform powering equity crowdfunding and private raises.",
     achievements: [
       "Shipped an AI chat assistant for issuers, cutting routine questions to internal teams by 25%.",
-      "Launched the DealMaker MCP, supporting issuers through onboarding and live raise activities.",
+      "Launched the DealMaker MCP server, supporting issuers and their AI tools through onboarding and live raise activities.",
       "Led AI-driven regulatory due diligence, making the process 30% faster.",
       "Launched AI-assisted legal filing drafts, cutting turnaround from weeks to days.",
       "Reimagined issuer onboarding end to end, making it 20% faster.",

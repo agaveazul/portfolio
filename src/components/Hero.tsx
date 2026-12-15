@@ -88,8 +88,9 @@ export default function Hero() {
               I&apos;m Richard Strauss, a principal product leader with 9+ years
               of experience building and scaling digital products across
               fintech, eCommerce, loyalty, and SaaS. I specialize in generative
-              AI, personalization, and experimentation, currently leading
-              AI-driven issuer experience at DealMaker.
+              AI, AI agents, personalization, and experimentation, currently
+              leading AI-driven issuer experience at DealMaker, including its AI
+              assistant and MCP server.
             </motion.p>
 
             <motion.div
